@@ -13,7 +13,7 @@
 window.SITE = {
   brand: "BOATMAN",
   brandCn: "船夫",
-  company: "广东省船夫电子科技有限公司",
+  company: "广东省船夫电子有限公司",
   companyEn: "Guangdong Boatman Electronics Co.,Ltd",
   slogan: "无线之力，船夫智造",
   vision: "百年船夫，船行百年",

@@ -9,8 +9,9 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+<div class="app-wrap">
 
-  <!-- ============ 顶部导航 ============ -->
+  <!-- ============ 顶部品牌栏 ============ -->
   <header class="site-nav" id="siteNav">
     <div class="container nav-inner">
       <a href="#home" class="logo">
@@ -20,7 +21,7 @@
         <a href="#home" class="nav-link">首页</a>
         <a href="#about" class="nav-link">关于我们</a>
         <a href="#products" class="nav-link">产品中心</a>
-        <a href="#factory" class="nav-link">实力工厂</a>
+        <a href="#factory" class="nav-link">工厂</a>
         <a href="#channels" class="nav-link">业务渠道</a>
         <a href="#contact" class="nav-link">联系我们</a>
       </nav>
@@ -61,7 +62,12 @@
         </div>
         <aside class="about-side">
           <div class="stats-grid" id="statsGrid"></div>
-          <div class="culture-box" id="cultureBox"></div>
+          <div class="culture-box">
+            <div class="culture-list" id="cultureBox"></div>
+            <div class="culture-diagram">
+              <img src="images/brand/culture-diagram.png" alt="代理·员工·供应商 共创利润" />
+            </div>
+          </div>
         </aside>
       </div>
     </div>
@@ -85,8 +91,8 @@
   <section class="section factory" id="factory">
     <div class="container">
       <div class="section-head">
-        <h2 class="section-title">实力工厂</h2>
-        <p class="section-sub">FACTORY & CERTIFICATE</p>
+        <h2 class="section-title">工厂</h2>
+        <p class="section-sub">FACTORY</p>
         <span class="section-line"></span>
       </div>
       <div class="factory-grid">
@@ -109,8 +115,7 @@
           <img src="images/factory/factory-6.png" alt="团队风采" loading="lazy" />
         </figure>
         <figure class="cert-card">
-          <img src="images/brand/certificate.png" alt="高新技术企业证书" loading="lazy" />
-          <figcaption>国家高新技术企业 · 131 项产品相关专利</figcaption>
+          <img src="images/factory/showroom-wall.jpg" alt="船夫产品诞生与专利展示墙" loading="lazy" />
         </figure>
       </div>
     </div>
@@ -163,6 +168,26 @@
       <p class="footer-url" id="footerUrl"></p>
     </div>
   </footer>
+
+  <!-- ============ 底部 Tab 导航 ============ -->
+  <nav class="app-tabbar" id="appTabbar">
+    <a href="#home" class="tab-item active" data-target="home">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></span><span class="tab-text">首页</span>
+    </a>
+    <a href="#products" class="tab-item" data-target="products">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg></span><span class="tab-text">产品</span>
+    </a>
+    <a href="#factory" class="tab-item" data-target="factory">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l5 3.5V9l5 3.5V9l5 3.5V21H4z"/><path d="M9 21v-4h6v4"/></svg></span><span class="tab-text">工厂</span>
+    </a>
+    <a href="#channels" class="tab-item" data-target="channels">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M10.5 6.7 6.5 16.3M13.5 6.7l4 9.6"/></svg></span><span class="tab-text">渠道</span>
+    </a>
+    <a href="#contact" class="tab-item" data-target="contact">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span class="tab-text">联系</span>
+    </a>
+  </nav>
+</div>
 
   <!-- ============ 产品详情弹窗 ============ -->
   <div class="modal" id="productModal" hidden>

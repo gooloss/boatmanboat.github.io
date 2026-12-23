@@ -109,7 +109,13 @@ ul { list-style: none; }
 }
 .stat-num { font-size: 28px; font-weight: 900; color: var(--red); }
 .stat-label { font-size: 13px; color: var(--gray); margin-top: 4px; }
-.culture-box { background: var(--bg); border-radius: var(--radius); padding: 22px; }
+.culture-box {
+  background: var(--bg); border-radius: var(--radius); padding: 22px;
+  display: flex; align-items: center; gap: 20px;
+}
+.culture-list { flex: 0.85; min-width: 0; }
+.culture-diagram { flex: 1.45; min-width: 0; display: flex; align-items: center; justify-content: center; }
+.culture-diagram img { width: 100%; height: auto; object-fit: contain; }
 .culture-item { padding: 12px 0; border-bottom: 1px dashed var(--line); }
 .culture-item:last-child { border-bottom: 0; }
 .culture-item .c-title { font-weight: 700; color: var(--ink); }
@@ -172,9 +178,8 @@ ul { list-style: none; }
 .factory-grid figure { border-radius: var(--radius); overflow: hidden; background: var(--bg); }
 .factory-main { grid-column: span 2; grid-row: span 2; }
 .factory-grid img { width: 100%; height: 100%; object-fit: cover; }
-.cert-card { display: flex; flex-direction: column; }
-.cert-card img { height: 200px; object-fit: contain; padding: 16px; background: var(--red-soft); }
-.cert-card figcaption { padding: 14px 16px; font-size: 13px; color: var(--gray); text-align: center; }
+.cert-card { display: flex; grid-column: 2; }
+.cert-card img { width: 100%; height: 100%; aspect-ratio: 3/2; object-fit: cover; padding: 0; background: var(--bg); }
 
 /* ---------- 渠道 ---------- */
 .channel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
@@ -331,7 +336,7 @@ ul { list-style: none; }
   background-size: 100% 8px; background-repeat: no-repeat; background-position: center;
 }
 .film-photo { position: relative; background: #0a1620; padding: 10px; overflow: hidden; }
-.film-photo img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 10px; background: #0d1b26; }
+.film-photo img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 10px; background: #0d1b26; }
 /* 扫描高光 */
 .film-photo::after {
   content: ""; position: absolute; left: 0; right: 0; height: 60px; top: -60px;
@@ -385,3 +390,95 @@ ul { list-style: none; }
   .section { padding: 50px 0; }
   .qr-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ============================================================
+   手机 App 式 H5 覆盖层（强制窄屏单列 + 底部 Tab 导航）
+   ============================================================ */
+body { background: #1c2026; }
+
+.app-wrap {
+  max-width: 480px; margin: 0 auto; min-height: 100vh;
+  background: var(--bg); position: relative;
+  box-shadow: 0 0 40px rgba(0,0,0,.45);
+  padding-bottom: 86px;
+}
+
+/* 顶部品牌栏：隐藏横向菜单与汉堡，只留 Logo */
+.site-nav { position: sticky; top: 0; }
+.nav-inner { height: 60px; justify-content: center; }
+.nav-menu, .nav-toggle { display: none !important; }
+.logo-img { height: 40px; }
+
+/* 底部 Tab 导航 */
+.app-tabbar {
+  position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
+  width: 100%; max-width: 480px; z-index: 150;
+  background: var(--white); border-top: 1px solid var(--line);
+  display: flex; padding: 6px 0 calc(6px + env(safe-area-inset-bottom, 0px));
+}
+.tab-item {
+  flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px;
+  padding: 6px 0; color: var(--gray); font-size: 11px; line-height: 1.2;
+}
+.tab-icon { width: 22px; height: 22px; line-height: 1; transition: transform .2s; display: flex; }
+.tab-icon svg { width: 22px; height: 22px; }
+.tab-item.active { color: var(--red); font-weight: 700; }
+.tab-item.active .tab-icon { transform: scale(1.1); }
+
+/* Hero 手机化 */
+/* 首屏：满版纯红封面 */
+.hero {
+  min-height: 100svh; background: var(--red);
+  display: flex; align-items: center;
+}
+.hero-mask { background: transparent; }
+.hero-inner { padding: 24px; text-align: center; }
+.hero-brand { letter-spacing: 4px; }
+.hero-title { font-size: 32px; letter-spacing: 3px; }
+.hero-actions { justify-content: center; }
+
+/* 通用区块居中单列 */
+.section { padding: 42px 0; }
+.section-head { margin-bottom: 22px; text-align: center; }
+.section-title { font-size: 23px; }
+.section-line { margin: 12px auto 0; }
+.about-grid, .contact-grid { grid-template-columns: 1fr; gap: 24px; }
+
+/* 产品：单列大卡片，筛选横滑 */
+.filter-bar {
+  flex-wrap: nowrap; overflow-x: auto; gap: 10px; padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none;
+}
+.filter-bar::-webkit-scrollbar { display: none; }
+.filter-btn { white-space: nowrap; padding: 8px 18px; }
+.product-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.product-card { border-radius: 12px; padding-bottom: 8px; }
+.product-card:hover { transform: none; box-shadow: var(--shadow); }
+.product-img { aspect-ratio: 1/1; }
+.product-img img { padding: 8px; }
+.product-name {
+  font-size: 12px; font-weight: 700; text-align: center;
+  padding: 0 6px; line-height: 1.3;
+}
+
+/* 工厂 / 渠道 / 二维码 */
+.factory-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.factory-main { grid-column: span 2; grid-row: auto; }
+.channel-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.channel-card { padding: 22px 16px; }
+.qr-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+
+/* 详情弹窗：底部弹出，单列 */
+.modal { padding: 0; align-items: flex-end; }
+.modal-panel {
+  max-width: 480px; width: 100%; max-height: 92vh;
+  border-radius: 22px 22px 0 0;
+}
+.modal-body { grid-template-columns: 1fr; gap: 20px; padding: 22px 18px; }
+.modal-img img { max-height: 260px; }
+
+/* 画廊窄屏适配 · 3:4 竖版 */
+.gallery-stage { padding: 0 12px; gap: 10px; }
+.film-frame { width: min(330px, 74vw); }
+.gallery-arrow { width: 40px; height: 40px; font-size: 22px; flex: 0 0 40px; }
+

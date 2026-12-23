@@ -113,45 +113,17 @@
 
     grid.innerHTML = list
       .map((p) => {
-        const price = (p.prices && p.prices[0]) ? p.prices[0][1] : "询价";
-        const colors = p.colors || null;
-        const cardImg = colors ? colors[0].img : p.img;
-        const swatchHtml = (list, cls) =>
-          `<div class="${cls}">${list
-            .map(
-              (c, i) =>
-                `<span class="swatch ${i === 0 ? "active" : ""}" data-img="${imgPath(c.img)}" data-name="${c.name}" title="${c.name}"><span class="dot ${c.name === "碳纤" ? "dot-carbon" : ""}" ${c.name === "碳纤" ? "" : `style="background:${c.swatch}"`}></span>${c.name}</span>`
-            )
-            .join("")}</div>`;
+        const cardImg = p.colors ? p.colors[0].img : p.img;
         return `
         <article class="product-card" data-id="${p.id}">
           <div class="product-img"><img src="${imgPath(cardImg)}" alt="${p.name}" loading="lazy" /></div>
-          <div class="product-info">
-            <div class="product-name">${p.name}</div>
-            <div class="product-en">${p.en}</div>
-            <div class="product-desc">${p.desc || ""}</div>
-            ${colors ? swatchHtml(colors, "card-swatches") : ""}
-            <div class="product-foot">
-              <span class="product-price">${price}</span>
-              <span class="product-cat-tag">${catName(p.cat)}</span>
-            </div>
-          </div>
+          <div class="product-name">${p.name}</div>
         </article>`;
       })
       .join("");
 
     grid.querySelectorAll(".product-card").forEach((card) => {
       card.addEventListener("click", () => openModal(card.dataset.id));
-      // 卡片上的颜色选择：只切换本卡片图片，不打开弹窗
-      card.querySelectorAll(".swatch").forEach((sw) => {
-        sw.addEventListener("click", (e) => {
-          e.stopPropagation();
-          card.querySelectorAll(".swatch").forEach((x) => x.classList.remove("active"));
-          sw.classList.add("active");
-          const img = card.querySelector(".product-img img");
-          if (img) img.src = sw.dataset.img;
-        });
-      });
     });
   }
 
@@ -427,7 +399,7 @@
       .join("");
   }
 
-  /* ---------- 移动端菜单 ---------- */
+  /* ---------- 移动端菜单（顶部汉堡，App 式下隐藏保留） ---------- */
   function initNav() {
     const toggle = $("#navToggle");
     const menu = $("#navMenu");
@@ -435,6 +407,32 @@
     toggle.addEventListener("click", () => menu.classList.toggle("open"));
     menu.querySelectorAll(".nav-link").forEach((a) =>
       a.addEventListener("click", () => menu.classList.remove("open"))
+    );
+  }
+
+  /* ---------- 底部 Tab 导航：点击 + 滚动联动高亮 ---------- */
+  function initTabbar() {
+    const bar = $("#appTabbar");
+    if (!bar) return;
+    const tabs = Array.from(bar.querySelectorAll(".tab-item"));
+    const setActive = (id) =>
+      tabs.forEach((t) => t.classList.toggle("active", t.dataset.target === id));
+    tabs.forEach((t) =>
+      t.addEventListener("click", () => setActive(t.dataset.target))
+    );
+    const sections = ["home", "products", "factory", "channels", "contact"]
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+    if (!sections.length) return;
+    window.addEventListener(
+      "scroll",
+      () => {
+        const y = window.scrollY + 120;
+        let current = sections[0].id;
+        for (const s of sections) { if (s.offsetTop <= y) current = s.id; }
+        setActive(current);
+      },
+      { passive: true }
     );
   }
 
@@ -448,4 +446,5 @@
   renderChannels();
   renderQr();
   initNav();
+  initTabbar();
 })();
