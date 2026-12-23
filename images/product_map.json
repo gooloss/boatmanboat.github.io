@@ -1,0 +1,257 @@
+{
+  "al-bait-boat": {
+    "page": 7,
+    "img": "products/al-bait-boat.jpeg",
+    "size": "826x690"
+  },
+  "actor-han": {
+    "page": 8,
+    "img": "products/actor-han.jpeg",
+    "size": "826x460"
+  },
+  "song-bait-boat": {
+    "page": 9,
+    "img": "products/song-bait-boat.jpeg",
+    "size": "826x574"
+  },
+  "vulcan-v3": {
+    "page": 10,
+    "img": "products/vulcan-v3.jpeg",
+    "size": "869x728"
+  },
+  "vulcan-v5": {
+    "page": 11,
+    "img": "products/vulcan-v5.jpeg",
+    "size": "869x728"
+  },
+  "actor-max": {
+    "page": 12,
+    "img": "products/actor-max.jpeg",
+    "size": "1055x719"
+  },
+  "vertical-rod-holder": {
+    "page": 13,
+    "img": "products/vertical-rod-holder.jpeg",
+    "size": "1315x1118"
+  },
+  "lightning-3": {
+    "page": 14,
+    "img": "products/lightning-3.jpeg",
+    "size": "524x393"
+  },
+  "lightning-9": {
+    "page": 15,
+    "img": "products/lightning-9.jpeg",
+    "size": "861x567"
+  },
+  "elf-sn5": {
+    "page": 16,
+    "img": "products/elf-sn5.jpeg",
+    "size": "771x1019"
+  },
+  "black-float-alarm": {
+    "page": 17,
+    "img": "products/black-float-alarm.jpeg",
+    "size": "434x719"
+  },
+  "manatee-n8": {
+    "page": 18,
+    "img": "products/manatee-n8.jpeg",
+    "size": "861x535"
+  },
+  "floating-chopsticks": {
+    "page": 19,
+    "img": "products/floating-chopsticks.jpeg",
+    "size": "1000x1000"
+  },
+  "monofilament-line": {
+    "page": 20,
+    "img": "products/monofilament-line.jpeg",
+    "size": "503x589"
+  },
+  "braided-pe-line": {
+    "page": 21,
+    "img": "products/braided-pe-line.jpeg",
+    "size": "689x766"
+  },
+  "braided-leader": {
+    "page": 22,
+    "img": "products/braided-leader.jpeg",
+    "size": "811x785"
+  },
+  "multi-rig": {
+    "page": 23,
+    "img": "products/multi-rig.jpeg",
+    "size": "732x547"
+  },
+  "leader-lead-rig": {
+    "page": 24,
+    "img": "products/leader-lead-rig.jpeg",
+    "size": "650x547"
+  },
+  "aircraft-leads": {
+    "page": 25,
+    "img": "products/aircraft-leads.jpeg",
+    "size": "417x638"
+  },
+  "tungsten-putty": {
+    "page": 26,
+    "img": "products/tungsten-putty.jpeg",
+    "size": "722x547"
+  },
+  "carp-hooks": {
+    "page": 27,
+    "img": "products/carp-hooks.jpeg",
+    "size": "354x633"
+  },
+  "hawaiian-connector": {
+    "page": 28,
+    "img": "products/hawaiian-connector.jpeg",
+    "size": "915x915"
+  },
+  "anti-snag-seat": {
+    "page": 29,
+    "img": "products/anti-snag-seat.jpeg",
+    "size": "867x663"
+  },
+  "short-t-sleeve": {
+    "page": 30,
+    "img": "products/short-t-sleeve.jpeg",
+    "size": "943x943"
+  },
+  "hook-deflect-sleeve": {
+    "page": 31,
+    "img": "products/hook-deflect-sleeve.jpeg",
+    "size": "1049x1049"
+  },
+  "q-swivel-connector": {
+    "page": 32,
+    "img": "products/q-swivel-connector.jpeg",
+    "size": "864x864"
+  },
+  "silicone-sleeve": {
+    "page": 33,
+    "img": "products/silicone-sleeve.jpeg",
+    "size": "354x633"
+  },
+  "carp-rod-a7": {
+    "page": 34,
+    "img": "products/carp-rod-a7.jpeg",
+    "size": "762x642"
+  },
+  "horn-self-lock-bracket": {
+    "page": 35,
+    "img": "products/horn-self-lock-bracket.jpeg",
+    "size": "1090x922"
+  },
+  "power-ps260": {
+    "page": 36,
+    "img": "products/power-ps260.jpeg",
+    "size": "508x649"
+  },
+  "storage-box": {
+    "page": 37,
+    "img": "products/storage-box.jpeg",
+    "size": "964x970"
+  },
+  "ice-fish-finder": {
+    "page": 38,
+    "img": "products/ice-fish-finder.jpeg",
+    "size": "893x983"
+  },
+  "carp-alarm": {
+    "page": 39,
+    "img": "products/carp-alarm.jpeg",
+    "size": "524x573"
+  },
+  "general-spreader": {
+    "page": 40,
+    "img": "products/general-spreader.jpeg",
+    "size": "630x687"
+  },
+  "actor-spreader": {
+    "page": 41,
+    "img": "products/actor-spreader.jpeg",
+    "size": "980x736"
+  },
+  "crusher-mb01": {
+    "page": 42,
+    "img": "products/crusher-mb01.jpeg",
+    "size": "608x1028"
+  },
+  "crusher-mb02": {
+    "page": 43,
+    "img": "products/crusher-mb02.jpeg",
+    "size": "1072x696"
+  },
+  "sun-shirt": {
+    "page": 44,
+    "img": "products/sun-shirt.jpeg",
+    "size": "1080x1028"
+  },
+  "fishing-cap": {
+    "page": 45,
+    "img": "products/fishing-cap.jpeg",
+    "size": "902x593"
+  },
+  "camping-light": {
+    "page": 46,
+    "img": "products/camping-light.jpeg",
+    "size": "532x640"
+  },
+  "boat-hook": {
+    "page": 47,
+    "img": "products/boat-hook.jpeg",
+    "size": "1354x1461"
+  },
+  "bait-scoop": {
+    "page": 48,
+    "img": "products/bait-scoop.jpeg",
+    "size": "1071x1003"
+  },
+  "ground-stand": {
+    "page": 49,
+    "img": "products/ground-stand.jpeg",
+    "size": "532x632"
+  },
+  "fold-net": {
+    "page": 50,
+    "img": "products/fold-net.jpeg",
+    "size": "1080x1028"
+  },
+  "fishing-cooler": {
+    "page": 51,
+    "img": "products/fishing-cooler.jpeg",
+    "size": "1051x813"
+  },
+  "soft-leather-cooler": {
+    "page": 52,
+    "img": "products/soft-leather-cooler.jpeg",
+    "size": "533x641"
+  },
+  "car-fridge": {
+    "page": 53,
+    "img": "products/car-fridge.jpeg",
+    "size": "1118x946"
+  },
+  "fishing-shears": {
+    "page": 54,
+    "img": "products/fishing-shears.jpeg",
+    "size": "574x1028"
+  },
+  "bait-needle-set": {
+    "page": 55,
+    "img": "products/bait-needle-set.jpeg",
+    "size": "1118x920"
+  },
+  "steel-cup": {
+    "page": 56,
+    "img": "products/steel-cup.jpeg",
+    "size": "533x641"
+  },
+  "flashlight": {
+    "page": 57,
+    "img": "products/flashlight.jpeg",
+    "size": "1118x1070"
+  }
+}
