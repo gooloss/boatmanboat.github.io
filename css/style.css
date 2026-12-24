@@ -330,15 +330,6 @@ ul { list-style: none; }
 .corner.bl { bottom: 12px; left: 12px; border-right: 0; border-top: 0; }
 .corner.br { bottom: 12px; right: 12px; border-left: 0; border-top: 0; }
 
-/* 科技齿孔刻度条 */
-.film-perf { height: 22px; background: rgba(6,13,21,.6); }
-.film-perf.top { border-radius: 20px 20px 0 0; }
-.film-perf.bottom { border-radius: 0 0 20px 20px; }
-.film-perf::before {
-  content: ""; display: block; height: 100%;
-  background-image: repeating-linear-gradient(90deg, rgba(56,189,248,.5) 0 14px, transparent 14px 38px);
-  background-size: 100% 8px; background-repeat: no-repeat; background-position: center;
-}
 .film-photo { position: relative; background: #0a1620; padding: 10px; overflow: hidden; }
 .film-photo img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 10px; background: #0d1b26; }
 /* 扫描高光 */

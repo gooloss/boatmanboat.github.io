@@ -289,12 +289,10 @@
         <div class="film-frame">
           <span class="corner tl"></span><span class="corner tr"></span>
           <span class="corner bl"></span><span class="corner br"></span>
-          <div class="film-perf top"></div>
           <div class="film-photo">
             <img src="${imgPath(src)}" alt="${p.name} 应用场景 ${(i % frames.length) + 1}" loading="lazy" />
             <span class="film-no">${(i % frames.length) + 1} / ${frames.length}</span>
           </div>
-          <div class="film-perf bottom"></div>
         </div>`
       )
       .join("");
