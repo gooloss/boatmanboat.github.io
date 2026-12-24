@@ -71,7 +71,9 @@ ul { list-style: none; }
 .hero-brand { font-size: 16px; letter-spacing: 6px; opacity: .9; margin-bottom: 14px; }
 .hero-title { font-size: clamp(38px, 6vw, 64px); font-weight: 900; letter-spacing: 4px; }
 .hero-slogan { font-size: clamp(20px, 3vw, 28px); font-weight: 700; margin-top: 12px; letter-spacing: 3px; }
-.hero-company { margin-top: 16px; font-size: 15px; opacity: .92; }
+.hero-company { margin-top: 16px; font-size: 15px; opacity: .92; text-align: center; }
+.hero-company-cn, .hero-company-en { display: block; text-align: center; }
+.hero-company-en { font-size: 13px; opacity: .85; margin-top: 4px; letter-spacing: 1px; }
 .hero-actions { margin-top: 30px; display: flex; gap: 16px; flex-wrap: wrap; }
 
 .btn {
@@ -94,8 +96,10 @@ ul { list-style: none; }
 .about { background: var(--white); }
 .about-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; }
 .about-text p { color: var(--gray); margin-bottom: 16px; }
+.about-text p:not(.honor-lead) { text-indent: 2em; text-align: justify; }
 .about-text p:first-of-type { color: var(--ink); }
-.honor-list { margin-top: 18px; }
+.honor-lead { font-weight: 700; color: var(--ink); margin-bottom: 10px; }
+.honor-list { margin-top: 4px; }
 .honor-list li {
   position: relative; padding-left: 22px; margin-bottom: 10px; color: var(--ink); font-size: 15px;
 }

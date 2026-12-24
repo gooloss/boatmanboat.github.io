@@ -18,9 +18,13 @@
   }
 
   function renderSite() {
-    fillText("heroCompany", `${SITE.company} · ${SITE.companyEn}`);
+    const heroCompany = document.getElementById("heroCompany");
+    if (heroCompany) heroCompany.innerHTML =
+      `<span class="hero-company-cn">${SITE.company}</span><span class="hero-company-en">${SITE.companyEn}</span>`;
     fillText("profile1", SITE.profile);
     fillText("profile2", SITE.profile2);
+    fillText("profile3", SITE.profile3);
+    fillText("honorLead", SITE.honorLead);
     fillText("contactCompany", SITE.company);
     fillText("contactAddress", SITE.address);
     fillText("contactUrl", SITE.url);
