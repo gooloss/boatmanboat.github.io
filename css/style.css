@@ -60,7 +60,7 @@ ul { list-style: none; }
   position: relative;
   min-height: 78vh;
   display: flex; align-items: center;
-  background: url("../images/brand/hero.png") center/cover no-repeat;
+  background: url("../images/brand/hero.webp") center/cover no-repeat;
   color: var(--white);
 }
 .hero-mask {
@@ -167,7 +167,7 @@ ul { list-style: none; }
   border-radius: 8px; padding: 5px 10px; background: var(--white); transition: all .2s;
 }
 .swatch .dot { width: 16px; height: 16px; border-radius: 50%; border: 1px solid rgba(0,0,0,.15); display: inline-block; }
-.dot-carbon { background-color: #5f6268; background-image: url("../images/brand/carbon-texture.png"); background-size: cover; background-position: center; }
+.dot-carbon { background-color: #5f6268; background-image: url("../images/brand/carbon-texture.webp"); background-size: cover; background-position: center; }
 .swatch:hover { border-color: var(--red); }
 .swatch.active { border-color: var(--red); background: var(--red-soft); }
 .card-swatches { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
@@ -263,7 +263,7 @@ ul { list-style: none; }
 /* 背景：压暗的水面 + 深色渐变 */
 .gallery-bg {
   position: absolute; inset: 0;
-  background: url("../images/brand/lake-bg.png") center/cover no-repeat;
+  background: url("../images/brand/lake-bg.webp") center/cover no-repeat;
   filter: brightness(.26) saturate(.85);
 }
 .gallery-mask {

@@ -230,7 +230,7 @@
     const g = p.gallery || [];
     const out = [];
     for (let i = 0; i < GALLERY_COUNT; i++) {
-      out.push(g[i] || "brand/gallery-placeholder.png");
+      out.push(g[i] || "brand/gallery-placeholder.webp");
     }
     return out;
   }
