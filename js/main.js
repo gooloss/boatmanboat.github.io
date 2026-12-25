@@ -211,6 +211,29 @@
     );
   }
 
+  // 移动端：顶部下滑 / 底部上滑手势关闭详情弹窗
+  const modalPanel = $("#modalPanel");
+  let touchStartY = 0;
+  let touchStartTop = 0;
+  let touchStartMax = 0;
+  if (modalPanel) {
+    modalPanel.addEventListener(
+      "touchstart",
+      (e) => {
+        touchStartY = e.touches[0].clientY;
+        touchStartTop = modalBody.scrollTop;
+        touchStartMax = modalBody.scrollHeight - modalBody.clientHeight;
+      },
+      { passive: true }
+    );
+    modalPanel.addEventListener("touchend", (e) => {
+      const dy = e.changedTouches[0].clientY - touchStartY;
+      const atTop = touchStartTop <= 1;
+      const atBottom = touchStartTop >= touchStartMax - 1;
+      if ((atTop && dy > 80) || (atBottom && dy < -80)) closeModal();
+    });
+  }
+
   /* ---------- 产品应用画廊（全屏胶片，左右循环拖拽） ---------- */
   const GALLERY_COUNT = 6;
   const overlay = $("#galleryOverlay");
@@ -318,6 +341,22 @@
   if (galleryPrev) galleryPrev.addEventListener("click", () => goTo(cur - 1));
   if (galleryNext) galleryNext.addEventListener("click", () => goTo(cur + 1));
   if (galleryBack) galleryBack.addEventListener("click", closeGallery);
+
+  // 画廊：上滑超过 80px 直接退出
+  let galStartY = 0;
+  if (overlay) {
+    overlay.addEventListener(
+      "touchstart",
+      (e) => {
+        galStartY = e.touches[0].clientY;
+      },
+      { passive: true }
+    );
+    overlay.addEventListener("touchend", (e) => {
+      const dy = e.changedTouches[0].clientY - galStartY;
+      if (dy < -80) closeGallery();
+    });
+  }
   if (dotsBox) {
     dotsBox.addEventListener("click", (e) => {
       const dot = e.target.closest(".gallery-dot");

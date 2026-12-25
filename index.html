@@ -194,8 +194,11 @@
   <!-- ============ 产品详情弹窗 ============ -->
   <div class="modal" id="productModal" hidden>
     <div class="modal-mask" data-close></div>
-    <div class="modal-panel">
-      <button class="modal-close" data-close aria-label="关闭">×</button>
+    <div class="modal-panel" id="modalPanel">
+      <div class="modal-sheet-head">
+        <span class="modal-handle" data-close aria-label="下滑关闭"></span>
+        <button class="modal-close" data-close aria-label="关闭">×</button>
+      </div>
       <div class="modal-body" id="modalBody"></div>
     </div>
   </div>
