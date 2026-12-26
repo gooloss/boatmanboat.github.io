@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>船夫 BOATMAN · 智能垂钓设备 | 广东省船夫电子科技有限公司</title>
+  <meta name="description" content="船夫 BOATMAN 专注智能打窝船、声呐探鱼器与户外垂钓用品，业务遍及全球 100 多个国家和地区。" />
+  <link rel="icon" type="image/png" href="images/brand/logo.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="app-wrap">
+
+  <!-- ============ 顶部品牌栏 ============ -->
+  <header class="site-nav" id="siteNav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <img src="images/brand/logo.png" alt="船夫 BOATMAN" class="logo-img" />
+      </a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link">首页</a>
+        <a href="#about" class="nav-link">关于我们</a>
+        <a href="#products" class="nav-link">产品中心</a>
+        <a href="#factory" class="nav-link">工厂</a>
+        <a href="#channels" class="nav-link">业务渠道</a>
+        <a href="#contact" class="nav-link">联系我们</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ 首屏 Hero ============ -->
+  <section class="hero" id="home">
+    <div class="hero-mask"></div>
+    <div class="container hero-inner">
+      <p class="hero-brand">BOATMAN · 船夫</p>
+      <h1 class="hero-title">智能垂钓设备</h1>
+      <p class="hero-slogan">无线之力，船夫智造</p>
+      <p class="hero-company" id="heroCompany"></p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-red">浏览产品</a>
+        <a href="#about" class="btn btn-ghost">了解船夫</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 关于我们 ============ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">公司简介</h2>
+        <p class="section-sub">COMPANY PROFILE</p>
+        <span class="section-line"></span>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p id="profile1"></p>
+          <p id="profile2"></p>
+          <p id="profile3"></p>
+          <p class="honor-lead" id="honorLead"></p>
+          <ul class="honor-list" id="honorList"></ul>
+        </div>
+        <aside class="about-side">
+          <div class="stats-grid" id="statsGrid"></div>
+          <div class="culture-box">
+            <div class="culture-list" id="cultureBox"></div>
+            <div class="culture-diagram">
+              <img src="images/brand/culture-diagram.png" alt="代理·员工·供应商 共创利润" />
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 产品中心 ============ -->
+  <section class="section products" id="products">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">产品中心</h2>
+        <p class="section-sub">PRODUCT CATALOGUE</p>
+        <span class="section-line"></span>
+      </div>
+      <div class="filter-bar" id="filterBar"></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-tip" id="emptyTip" hidden>该分类暂无产品。</p>
+    </div>
+  </section>
+
+  <!-- ============ 实力工厂 ============ -->
+  <section class="section factory" id="factory">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">工厂</h2>
+        <p class="section-sub">FACTORY</p>
+        <span class="section-line"></span>
+      </div>
+      <div class="factory-grid">
+        <figure class="factory-main">
+          <img src="images/factory/factory-1.webp" alt="船夫工业园厂房" loading="lazy" />
+        </figure>
+        <figure class="factory-side">
+          <img src="images/factory/factory-2.webp" alt="生产基地" loading="lazy" />
+        </figure>
+        <figure class="factory-side">
+          <img src="images/factory/factory-3.webp" alt="厂区环境" loading="lazy" />
+        </figure>
+        <figure class="factory-side">
+          <img src="images/factory/factory-4.webp" alt="生产线" loading="lazy" />
+        </figure>
+        <figure class="factory-side">
+          <img src="images/factory/factory-5.webp" alt="研发测试" loading="lazy" />
+        </figure>
+        <figure class="factory-side">
+          <img src="images/factory/factory-6.webp" alt="团队风采" loading="lazy" />
+        </figure>
+        <figure class="cert-card">
+          <img src="images/factory/showroom-wall.webp" alt="船夫产品诞生与专利展示墙" loading="lazy" />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 业务渠道 ============ -->
+  <section class="section channels" id="channels">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">业务渠道</h2>
+        <p class="section-sub">BUSINESS CHANNELS</p>
+        <span class="section-line"></span>
+      </div>
+      <div class="channel-grid" id="channelGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ 联系我们 ============ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">联系我们</h2>
+        <p class="section-sub">CONTACT US</p>
+        <span class="section-line"></span>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-row"><span class="contact-label">公司名称</span><span id="contactCompany"></span></p>
+          <p class="contact-row"><span class="contact-label">工厂地址</span><span id="contactAddress"></span></p>
+          <p class="contact-row"><span class="contact-label">官方网址</span><span id="contactUrl"></span></p>
+          <p class="contact-row"><span class="contact-label">联系电话</span><span id="contactPhone"></span></p>
+          <p class="contact-row"><span class="contact-label">邮箱</span><span id="contactEmail"></span></p>
+        </div>
+        <div class="contact-qr">
+          <p class="qr-title">扫码关注官方账号</p>
+          <div class="qr-grid" id="qrGrid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-brand">BOATMAN</p>
+      <p class="footer-slogan">携手并进 · 共赢未来</p>
+      <p class="footer-en">HAND IN HAND FOR A WIN-WIN FUTURE</p>
+      <p class="footer-company" id="footerCompany"></p>
+      <p class="footer-address" id="footerAddress"></p>
+      <p class="footer-url" id="footerUrl"></p>
+    </div>
+  </footer>
+
+  <!-- ============ 底部 Tab 导航 ============ -->
+  <nav class="app-tabbar" id="appTabbar">
+    <a href="#home" class="tab-item active" data-target="home">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></span><span class="tab-text">首页</span>
+    </a>
+    <a href="#products" class="tab-item" data-target="products">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg></span><span class="tab-text">产品</span>
+    </a>
+    <a href="#factory" class="tab-item" data-target="factory">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l5 3.5V9l5 3.5V9l5 3.5V21H4z"/><path d="M9 21v-4h6v4"/></svg></span><span class="tab-text">工厂</span>
+    </a>
+    <a href="#channels" class="tab-item" data-target="channels">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M10.5 6.7 6.5 16.3M13.5 6.7l4 9.6"/></svg></span><span class="tab-text">渠道</span>
+    </a>
+    <a href="#contact" class="tab-item" data-target="contact">
+      <span class="tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span class="tab-text">联系</span>
+    </a>
+  </nav>
+</div>
+
+  <!-- ============ 产品详情弹窗 ============ -->
+  <div class="modal" id="productModal" hidden>
+    <div class="modal-mask" data-close></div>
+    <div class="modal-panel" id="modalPanel">
+      <div class="modal-sheet-head">
+        <span class="modal-handle" data-close aria-label="下滑关闭"></span>
+        <button class="modal-close" data-close aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- ============ 产品应用画廊（全屏胶片） ============ -->
+  <div class="gallery-overlay" id="galleryOverlay" hidden>
+    <div class="gallery-bg"></div>
+    <div class="gallery-mask"></div>
+    <header class="gallery-top">
+      <button class="gallery-back" id="galleryBack" aria-label="返回详情">← 返回详情</button>
+      <img class="gallery-logo" src="images/brand/logo.png" alt="船夫 BOATMAN" />
+      <span class="gallery-top-side"></span>
+    </header>
+    <div class="gallery-stage">
+      <button class="gallery-arrow prev" id="galleryPrev" aria-label="上一张">‹</button>
+      <div class="gallery-reel-viewport">
+        <div class="gallery-reel" id="galleryReel"></div>
+      </div>
+      <button class="gallery-arrow next" id="galleryNext" aria-label="下一张">›</button>
+    </div>
+    <div class="gallery-dots" id="galleryDots"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
