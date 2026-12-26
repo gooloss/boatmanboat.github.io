@@ -114,17 +114,15 @@ ul { list-style: none; }
 .stat-num { font-size: 28px; font-weight: 900; color: var(--red); }
 .stat-label { font-size: 13px; color: var(--gray); margin-top: 4px; }
 .culture-box {
-  background: var(--bg); border-radius: var(--radius); padding: 22px;
-  display: flex; align-items: center; gap: 20px;
+  background: var(--bg); border-radius: var(--radius); padding: 16px;
 }
-.culture-list { flex: 0.85; min-width: 0; }
-.culture-diagram { flex: 1.45; min-width: 0; display: flex; align-items: center; justify-content: center; }
-.culture-diagram img { width: 100%; height: auto; object-fit: contain; }
-.culture-item { padding: 12px 0; border-bottom: 1px dashed var(--line); }
-.culture-item:last-child { border-bottom: 0; }
+.culture-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.culture-item {
+  background: var(--white); border-radius: 12px; padding: 16px;
+}
 .culture-item .c-title { font-weight: 700; color: var(--ink); }
 .culture-item .c-en { font-size: 11px; letter-spacing: 2px; color: var(--gray); margin-left: 8px; }
-.culture-item .c-text { color: var(--red); font-weight: 600; margin-top: 2px; }
+.culture-item .c-text { color: var(--red); font-weight: 600; margin-top: 6px; }
 
 /* ---------- 产品筛选 ---------- */
 .filter-bar { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
